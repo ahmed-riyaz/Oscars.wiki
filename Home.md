@@ -1,5 +1,4 @@
 
-```markdown
 # Vehicle Maintenance System Wiki
 
 ## Project Overview
@@ -27,7 +26,6 @@ The Vehicle Maintenance System (VMS) is a Java-based application designed to man
    ```bash
    git clone https://github.com/your-repo/vehicle-maintenance-system.git
    cd vehicle-maintenance-system
-   ```
 
 2. **Set Up JavaFX**:
    - Download JavaFX SDK 23.0.2 from [Gluon](https://gluonhq.com/products/javafx/).
